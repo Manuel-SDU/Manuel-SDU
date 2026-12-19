@@ -1,4 +1,4 @@
-# Bob Qi
+# Chenze Qi
 
 **Software Engineering · Shandong University ’29**　/　UC Berkeley exchange
 
